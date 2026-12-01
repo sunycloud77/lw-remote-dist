@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.55",
+          "buildVersion": "55",
+          "date": "2026-12-01T00:09:32Z",
+          "localizedDescription": "App：修切回 App／重連時閃退（新串流開始前先把上一條連線完整停掉，不讓兩條連線重疊）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.55/LWRemote.ipa",
+          "size": 62634205
+        },
+        {
           "version": "1.0.54",
           "buildVersion": "54",
           "date": "2026-12-01T00:05:11Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "V7.70 App：影像正在進來時不理網頁的讀取進度（修一直狂讀取）\n\n- 使用者：為什麼會一直狂讀取（錄影：進度 50→16→61→45…、COMPLETE 後又重來，一直沒看到遊戲畫面）\n- 原因：網頁控制通道 22:51:01 重連後開始送讀取進度（每 0.1 秒），但 Moonlight 串流沒斷、沒有新的 play → 網頁一直不收；\n  1.0.45 看到有畫面就收起讀取畫面，網頁下一筆進度又把它重開（從 0 算）→ 一直循環\n- 修法：2 秒內有影像進來就不理網頁的 ldr 進度（正在顯示的照常更新）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.46/LWRemote.ipa",
           "size": 48437187
-        },
-        {
-          "version": "1.0.45",
-          "buildVersion": "45",
-          "date": "2026-11-24T12:16:16Z",
-          "localizedDescription": "V7.69 App：斷線重連、鎖屏解鎖回來也顯示讀取畫面\n\n- 使用者：斷線＋重新連線中還是黑畫面；鎖屏一陣子解鎖回 App 也沒有讀取畫面\n- 串流結束／失敗、串流（重新）開始、App 回前景（離開超過 3 秒）→ 顯示讀取畫面（保險 120 秒）\n- 收到第一張畫面（Moonlight play 或每秒張數 > 0）才收起；淡出中又要顯示就重新開一個\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.45/LWRemote.ipa",
-          "size": 48436730
         }
       ],
       "appPermissions": {
