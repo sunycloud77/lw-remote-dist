@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.57",
+          "buildVersion": "57",
+          "date": "2026-12-01T06:59:33Z",
+          "localizedDescription": "App：動態島／鎖定畫面的鹿車、內政、國防、打怪按鈕改成 5 秒內按兩下才執行（防誤觸）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.57/LWRemote.ipa",
+          "size": 62638963
+        },
+        {
           "version": "1.0.56",
           "buildVersion": "56",
           "date": "2026-12-01T03:03:19Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "V7.72 App：電腦頁只鎖一個橫向（轉手機不再翻轉、不重開串流）\n\n- 使用者：手機從直的轉橫的還是會跑動畫，而且畫面被切\n- 以前鎖 .landscape（兩個橫向都可）→ 手機轉到另一邊 iOS 翻 180 度、動態島換邊、網頁以為大小變了重開串流\n- 改成進電腦頁時決定一個橫向（手機已往右轉就用那邊，不然手機往左轉那邊），之後只允許這一個；已鎖就不重鎖\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.48/LWRemote.ipa",
           "size": 48439625
-        },
-        {
-          "version": "1.0.47",
-          "buildVersion": "47",
-          "date": "2026-11-24T15:25:46Z",
-          "localizedDescription": "V7.71 App：電腦／程式頁鎖橫向（整體用橫的版面）\n\n- 使用者：Windows 桌面請照橫向的介面（左資訊列、右按鈕列），整體操作都要這樣；點程式也要是橫的\n- OrientDelegate（App 允許的方向）；網頁送 {t:'orient', land} → 鎖 .landscape（預設手機往左轉那個方向）／解鎖照手機方向\n- 離開遠端畫面自動解鎖；注入 window.lwNativeOrient = 1（網頁就不再自己把影像轉 90 度）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.47/LWRemote.ipa",
-          "size": 48439776
         }
       ],
       "appPermissions": {
