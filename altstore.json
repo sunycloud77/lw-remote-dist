@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.58",
+          "buildVersion": "58",
+          "date": "2026-12-01T09:41:06Z",
+          "localizedDescription": "App：鎖定畫面／動態島卡片顯示今日掠奪次數（掠奪 a/4，滿了變綠打勾）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.58/LWRemote.ipa",
+          "size": 62642355
+        },
+        {
           "version": "1.0.57",
           "buildVersion": "57",
           "date": "2026-12-01T06:59:33Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：橫拿時用橫向讀取影片\n\n- 使用者：橫拿的讀取畫面用 Agent Desktop 做的橫向影片（1672×940、10 秒、60fps，背景不動、人物上下飄，可無縫循環）\n- loading_land.mp4 打包進 App；讀取畫面依當下直／橫選影片，轉向時自動換\n- 橫拿：寬度塞滿、貼齊上方（頭在最上面不切），只切下面；下排較緊（76pt），模糊帶蓋住原本進度條修補過的 y 790～890\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.49/LWRemote.ipa",
           "size": 55999892
-        },
-        {
-          "version": "1.0.48",
-          "buildVersion": "48",
-          "date": "2026-11-24T16:04:50Z",
-          "localizedDescription": "V7.72 App：電腦頁只鎖一個橫向（轉手機不再翻轉、不重開串流）\n\n- 使用者：手機從直的轉橫的還是會跑動畫，而且畫面被切\n- 以前鎖 .landscape（兩個橫向都可）→ 手機轉到另一邊 iOS 翻 180 度、動態島換邊、網頁以為大小變了重開串流\n- 改成進電腦頁時決定一個橫向（手機已往右轉就用那邊，不然手機往左轉那邊），之後只允許這一個；已鎖就不重鎖\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.48/LWRemote.ipa",
-          "size": 48439625
         }
       ],
       "appPermissions": {
