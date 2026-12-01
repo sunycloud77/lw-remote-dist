@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.56",
+          "buildVersion": "56",
+          "date": "2026-12-01T03:03:19Z",
+          "localizedDescription": "App：遊戲畫面卡住／黑掉時蓋讀取畫面並自動重開串流；解碼器被收走時先 flush 再要關鍵幀\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.56/LWRemote.ipa",
+          "size": 62634054
+        },
+        {
           "version": "1.0.55",
           "buildVersion": "55",
           "date": "2026-12-01T00:09:32Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "V7.71 App：電腦／程式頁鎖橫向（整體用橫的版面）\n\n- 使用者：Windows 桌面請照橫向的介面（左資訊列、右按鈕列），整體操作都要這樣；點程式也要是橫的\n- OrientDelegate（App 允許的方向）；網頁送 {t:'orient', land} → 鎖 .landscape（預設手機往左轉那個方向）／解鎖照手機方向\n- 離開遠端畫面自動解鎖；注入 window.lwNativeOrient = 1（網頁就不再自己把影像轉 90 度）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.47/LWRemote.ipa",
           "size": 48439776
-        },
-        {
-          "version": "1.0.46",
-          "buildVersion": "46",
-          "date": "2026-11-24T14:56:19Z",
-          "localizedDescription": "V7.70 App：影像正在進來時不理網頁的讀取進度（修一直狂讀取）\n\n- 使用者：為什麼會一直狂讀取（錄影：進度 50→16→61→45…、COMPLETE 後又重來，一直沒看到遊戲畫面）\n- 原因：網頁控制通道 22:51:01 重連後開始送讀取進度（每 0.1 秒），但 Moonlight 串流沒斷、沒有新的 play → 網頁一直不收；\n  1.0.45 看到有畫面就收起讀取畫面，網頁下一筆進度又把它重開（從 0 算）→ 一直循環\n- 修法：2 秒內有影像進來就不理網頁的 ldr 進度（正在顯示的照常更新）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.46/LWRemote.ipa",
-          "size": 48437187
         }
       ],
       "appPermissions": {
