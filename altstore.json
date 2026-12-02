@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.59",
+          "buildVersion": "59",
+          "date": "2026-12-02T01:54:15Z",
+          "localizedDescription": "App：串流畫面整片黑（電腦照送畫面）也蓋讀取畫面並自動重開串流（看關鍵幀大小判斷）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.59/LWRemote.ipa",
+          "size": 62642586
+        },
+        {
           "version": "1.0.58",
           "buildVersion": "58",
           "date": "2026-12-01T09:41:06Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：讀取影片不再打斷 CarPlay／其他 App 的音樂\n\n- 使用者：過場時 Apple CarPlay 的音訊中斷了\n- 原因：App 從沒設 AVAudioSession，預設 soloAmbient（不混音）→ 讀取影片 AVQueuePlayer 一播放就啟用工作階段，iOS 把別的 App 的聲音停掉（就算靜音、影片沒有音軌）\n- 修法：App 啟動和讀取影片播放前都設 .ambient＋.mixWithOthers；讀取畫面收起後 setActive(false, .notifyOthersOnDeactivation) 讓被打斷的音樂接回\n- Moonlight 不是原因：playAudioOnPC＝聲音留在電腦，手機端 ArInit 不播\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.50/LWRemote.ipa",
           "size": 56000801
-        },
-        {
-          "version": "1.0.49",
-          "buildVersion": "49",
-          "date": "2026-11-24T17:14:37Z",
-          "localizedDescription": "App：橫拿時用橫向讀取影片\n\n- 使用者：橫拿的讀取畫面用 Agent Desktop 做的橫向影片（1672×940、10 秒、60fps，背景不動、人物上下飄，可無縫循環）\n- loading_land.mp4 打包進 App；讀取畫面依當下直／橫選影片，轉向時自動換\n- 橫拿：寬度塞滿、貼齊上方（頭在最上面不切），只切下面；下排較緊（76pt），模糊帶蓋住原本進度條修補過的 y 790～890\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.49/LWRemote.ipa",
-          "size": 55999892
         }
       ],
       "appPermissions": {
