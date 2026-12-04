@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.65",
+          "buildVersion": "65",
+          "date": "2026-12-04T11:55:29Z",
+          "localizedDescription": "App：組字中的注音（和聽寫中的字）直接先打進遊戲／電腦的輸入框，選好字退掉注音換成字（跟 iPhone 原生輸入框一樣看得到在打什麼）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.65/LWRemote.ipa",
+          "size": 62657533
+        },
+        {
           "version": "1.0.64",
           "buildVersion": "64",
           "date": "2026-12-04T11:37:59Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：遊戲畫面卡住／黑掉時蓋讀取畫面並自動重開串流；解碼器被收走時先 flush 再要關鍵幀\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.56/LWRemote.ipa",
           "size": 62634054
-        },
-        {
-          "version": "1.0.55",
-          "buildVersion": "55",
-          "date": "2026-12-01T00:09:32Z",
-          "localizedDescription": "App：修切回 App／重連時閃退（新串流開始前先把上一條連線完整停掉，不讓兩條連線重疊）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.55/LWRemote.ipa",
-          "size": 62634205
         }
       ],
       "appPermissions": {
