@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.72",
+          "buildVersion": "72",
+          "date": "2026-12-04T13:08:53Z",
+          "localizedDescription": "App：修編譯失敗（kbFrame 重複宣告：合併到原本的鍵盤高度回報）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.72/LWRemote.ipa",
+          "size": 62661918
+        },
+        {
           "version": "1.0.65",
           "buildVersion": "65",
           "date": "2026-12-04T11:55:29Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：動態島／鎖定畫面的鹿車、內政、國防、打怪按鈕改成 5 秒內按兩下才執行（防誤觸）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.57/LWRemote.ipa",
           "size": 62638963
-        },
-        {
-          "version": "1.0.56",
-          "buildVersion": "56",
-          "date": "2026-12-01T03:03:19Z",
-          "localizedDescription": "App：遊戲畫面卡住／黑掉時蓋讀取畫面並自動重開串流；解碼器被收走時先 flush 再要關鍵幀\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.56/LWRemote.ipa",
-          "size": 62634054
         }
       ],
       "appPermissions": {
