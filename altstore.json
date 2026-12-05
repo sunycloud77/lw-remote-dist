@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.73",
+          "buildVersion": "73",
+          "date": "2026-12-05T15:10:30Z",
+          "localizedDescription": "App：影像正常時每 3 秒問網頁有沒有蓋住影像（12/05 三次黑屏都是影像在播、畫面卻全黑），蓋住 6 秒就清掉並回報是哪個東西\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.73/LWRemote.ipa",
+          "size": 62663819
+        },
+        {
           "version": "1.0.72",
           "buildVersion": "72",
           "date": "2026-12-04T13:08:53Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：鎖定畫面／動態島卡片顯示今日掠奪次數（掠奪 a/4，滿了變綠打勾）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.58/LWRemote.ipa",
           "size": 62642355
-        },
-        {
-          "version": "1.0.57",
-          "buildVersion": "57",
-          "date": "2026-12-01T06:59:33Z",
-          "localizedDescription": "App：動態島／鎖定畫面的鹿車、內政、國防、打怪按鈕改成 5 秒內按兩下才執行（防誤觸）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.57/LWRemote.ipa",
-          "size": 62638963
         }
       ],
       "appPermissions": {
