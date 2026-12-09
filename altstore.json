@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.75",
+          "buildVersion": "75",
+          "date": "2026-12-09T03:14:39Z",
+          "localizedDescription": "App：設定頁「動作」移到最上面、改名「快捷動作」\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.75/LWRemote.ipa",
+          "size": 62662893
+        },
+        {
           "version": "1.0.74",
           "buildVersion": "74",
           "date": "2026-12-07T23:47:14Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：電腦有送畫面但手機整片黑時，讀畫面層正在顯示的那張判斷黑屏 → 清畫面層重接、還黑就重開串流，並回報狀態到電腦紀錄\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.60/LWRemote.ipa",
           "size": 62648042
-        },
-        {
-          "version": "1.0.59",
-          "buildVersion": "59",
-          "date": "2026-12-02T01:54:15Z",
-          "localizedDescription": "App：串流畫面整片黑（電腦照送畫面）也蓋讀取畫面並自動重開串流（看關鍵幀大小判斷）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.59/LWRemote.ipa",
-          "size": 62642586
         }
       ],
       "appPermissions": {
