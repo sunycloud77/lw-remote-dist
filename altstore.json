@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.77",
+          "buildVersion": "77",
+          "date": "2026-12-10T17:41:43Z",
+          "localizedDescription": "App：首頁遊玩模式切「純桌機」「手機＋S11」要先確認（會拆掉程式那格的虛擬螢幕；12/09 滑動誤觸連切）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.77/LWRemote.ipa",
+          "size": 62685892
+        },
+        {
           "version": "1.0.76",
           "buildVersion": "76",
           "date": "2026-12-10T16:44:15Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：iPhone 鍵盤上方加一行顯示打的字＋正在組的注音（藍底線），看得到實際打了什麼\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.62/LWRemote.ipa",
           "size": 62655414
-        },
-        {
-          "version": "1.0.61",
-          "buildVersion": "61",
-          "date": "2026-12-04T01:28:43Z",
-          "localizedDescription": "App：Moonlight 連線卡住（每秒回報沒在跑）也算卡住：主執行緒看門狗照樣蓋讀取畫面、重開串流；卡住／重開／失敗都回報到電腦紀錄\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.61/LWRemote.ipa",
-          "size": 62649417
         }
       ],
       "appPermissions": {
