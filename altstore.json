@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.79",
+          "buildVersion": "79",
+          "date": "2026-12-11T14:18:46Z",
+          "localizedDescription": "App：鍵盤高度改含上面工具列（12/11 遊戲聊天輸入框被工具列蓋住一半；鍵盤 frame 沒含工具列，等工具列擺上去再量實際位置）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.79/LWRemote.ipa",
+          "size": 62687653
+        },
+        {
           "version": "1.0.78",
           "buildVersion": "78",
           "date": "2026-12-11T05:38:27Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：拿掉鍵盤上方的打字顯示列（使用者說不用），工具列照舊；聽寫修正保留\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.64/LWRemote.ipa",
           "size": 62655385
-        },
-        {
-          "version": "1.0.63",
-          "buildVersion": "63",
-          "date": "2026-12-04T09:29:32Z",
-          "localizedDescription": "App：鍵盤麥克風聽寫中不清空輸入框（以前只聽到第一個字），停下來才一次送出，聽寫中的字顯示在鍵盤上方那行\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.63/LWRemote.ipa",
-          "size": 62655666
         }
       ],
       "appPermissions": {
