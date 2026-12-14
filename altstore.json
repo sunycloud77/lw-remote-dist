@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.80",
+          "buildVersion": "80",
+          "date": "2026-12-14T17:03:38Z",
+          "localizedDescription": "App：在家自動直連電腦的家裡位址（/hub/info 的 lan），連不到才走 Tailscale；首頁顯示「家裡直連／Tailscale」\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.80/LWRemote.ipa",
+          "size": 62691247
+        },
+        {
           "version": "1.0.79",
           "buildVersion": "79",
           "date": "2026-12-11T14:18:46Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：組字中的注音（和聽寫中的字）直接先打進遊戲／電腦的輸入框，選好字退掉注音換成字（跟 iPhone 原生輸入框一樣看得到在打什麼）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.65/LWRemote.ipa",
           "size": 62657533
-        },
-        {
-          "version": "1.0.64",
-          "buildVersion": "64",
-          "date": "2026-12-04T11:37:59Z",
-          "localizedDescription": "App：拿掉鍵盤上方的打字顯示列（使用者說不用），工具列照舊；聽寫修正保留\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.64/LWRemote.ipa",
-          "size": 62655385
         }
       ],
       "appPermissions": {
