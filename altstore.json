@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.82",
+          "buildVersion": "82",
+          "date": "2026-12-14T20:09:04Z",
+          "localizedDescription": "App：家裡直連時 Moonlight 沿用 Tailscale 位址的配對（不用重新輸 PIN）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.82/LWRemote.ipa",
+          "size": 62702138
+        },
+        {
           "version": "1.0.81",
           "buildVersion": "81",
           "date": "2026-12-14T17:24:46Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：影像正常時每 3 秒問網頁有沒有蓋住影像（12/05 三次黑屏都是影像在播、畫面卻全黑），蓋住 6 秒就清掉並回報是哪個東西\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.73/LWRemote.ipa",
           "size": 62663819
-        },
-        {
-          "version": "1.0.72",
-          "buildVersion": "72",
-          "date": "2026-12-04T13:08:53Z",
-          "localizedDescription": "App：修編譯失敗（kbFrame 重複宣告：合併到原本的鍵盤高度回報）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.72/LWRemote.ipa",
-          "size": 62661918
         }
       ],
       "appPermissions": {
