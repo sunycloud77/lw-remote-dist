@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.85",
+          "buildVersion": "85",
+          "date": "2026-12-15T05:34:32Z",
+          "localizedDescription": "App 1.0.85：外網入口網址的 Moonlight 沿用同一組 Sunshine 在家裡／Tailscale 位址的配對（不再要 PIN 卡在 97%）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.85/LWRemote.ipa",
+          "size": 62720353
+        },
+        {
           "version": "1.0.84",
           "buildVersion": "84",
           "date": "2026-12-15T04:42:54Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：快捷動作可以自己排順序、新增（長條手勢的所有功能）、改按鈕名稱；預設只留截圖、錄影、左右長條設定\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.76/LWRemote.ipa",
           "size": 62681542
-        },
-        {
-          "version": "1.0.75",
-          "buildVersion": "75",
-          "date": "2026-12-09T03:14:39Z",
-          "localizedDescription": "App：設定頁「動作」移到最上面、改名「快捷動作」\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.75/LWRemote.ipa",
-          "size": 62662893
         }
       ],
       "appPermissions": {
