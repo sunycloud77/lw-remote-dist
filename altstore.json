@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.88",
+          "buildVersion": "88",
+          "date": "2026-12-15T13:56:23Z",
+          "localizedDescription": "App 1.0.88：手機後台霧面玻璃由 App 畫（網頁 backdrop-filter 模糊不到底下的原生影像）：網頁送 {t:'glass'} 位置，App 在影像上、網頁下放 iOS 模糊\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.88/LWRemote.ipa",
+          "size": 64484552
+        },
+        {
           "version": "1.0.87",
           "buildVersion": "87",
           "date": "2026-12-15T09:34:40Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：鍵盤高度改含上面工具列（12/11 遊戲聊天輸入框被工具列蓋住一半；鍵盤 frame 沒含工具列，等工具列擺上去再量實際位置）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.79/LWRemote.ipa",
           "size": 62687653
-        },
-        {
-          "version": "1.0.78",
-          "buildVersion": "78",
-          "date": "2026-12-11T05:38:27Z",
-          "localizedDescription": "App 1.0.78：離開遠端畫面就停掉串流、計時器、網頁（12/11 回首頁再點程式，舊畫面背景重連遊戲串流跟程式串流互踢，一直跳讀取）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.78/LWRemote.ipa",
-          "size": 62686142
         }
       ],
       "appPermissions": {
