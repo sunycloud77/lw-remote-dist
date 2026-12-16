@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.90",
+          "buildVersion": "90",
+          "date": "2026-12-16T06:58:30Z",
+          "localizedDescription": "App 1.0.90：在家走家裡直連進遊戲、出門換行動網路時自動改走外網入口（或 Tailscale）重新連（12/16 14:44 在家進遊戲，換 5G 後網頁一直連家裡 10.0.0.2，卡「連線中…」兩分鐘以上）；SwiftUI 重畫不會把網址改回家裡位址\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.90/LWRemote.ipa",
+          "size": 64490869
+        },
+        {
           "version": "1.0.89",
           "buildVersion": "89",
           "date": "2026-12-16T01:59:26Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：在家自動找電腦（記住的家裡位址不通→掃手機 Wi-Fi 網段，用密碼確認），第一次在家或電腦換位址都不用先開 Tailscale\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.81/LWRemote.ipa",
           "size": 62701111
-        },
-        {
-          "version": "1.0.80",
-          "buildVersion": "80",
-          "date": "2026-12-14T17:03:38Z",
-          "localizedDescription": "App：在家自動直連電腦的家裡位址（/hub/info 的 lan），連不到才走 Tailscale；首頁顯示「家裡直連／Tailscale」\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.80/LWRemote.ipa",
-          "size": 62691247
         }
       ],
       "appPermissions": {
