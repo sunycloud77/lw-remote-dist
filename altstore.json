@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.94",
+          "buildVersion": "94",
+          "date": "2026-12-17T23:29:04Z",
+          "localizedDescription": "App 1.0.94：Debug 版加開機參數 -lwOpen game|main|prog，開 App 直接進第一台電腦的那一格（Mac 模擬器 iPhone Duo 測試沒辦法遠端點卡片）；正式版不變\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.94/LWRemote.ipa",
+          "size": 64492261
+        },
+        {
           "version": "1.0.93",
           "buildVersion": "93",
           "date": "2026-12-17T17:19:41Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.85：外網入口網址的 Moonlight 沿用同一組 Sunshine 在家裡／Tailscale 位址的配對（不再要 PIN 卡在 97%）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.85/LWRemote.ipa",
           "size": 62720353
-        },
-        {
-          "version": "1.0.84",
-          "buildVersion": "84",
-          "date": "2026-12-15T04:42:54Z",
-          "localizedDescription": "App 1.0.84：外網入口閘道——家裡直連不通先走 https 入口（電腦回報 wan），要登入就跳 App 內登入頁（動態碼），登入後信任裝置 cookie 也給首頁請求用；網址保留路徑前綴\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.84/LWRemote.ipa",
-          "size": 62721224
         }
       ],
       "appPermissions": {
