@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.93",
+          "buildVersion": "93",
+          "date": "2026-12-17T17:19:41Z",
+          "localizedDescription": "App 1.0.93：遊戲頁狀況走原生 HTTP 回報給電腦（/hub/diag，寫進 remote_log）：要載入的網址、載好／載入失敗、網頁程序被關、WebSocket 要連的網址／連上／錯誤／關閉代碼、網頁錯誤、Promise 錯誤、console.error；金鑰遮掉，一分鐘最多 40 筆（12/18 Mac 模擬器 iPhone Duo 遊戲頁卡讀取 97%、WebSocket 沒連上，看不到原因）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.93/LWRemote.ipa",
+          "size": 64492245
+        },
+        {
           "version": "1.0.92",
           "buildVersion": "92",
           "date": "2026-12-17T16:42:20Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.84：外網入口閘道——家裡直連不通先走 https 入口（電腦回報 wan），要登入就跳 App 內登入頁（動態碼），登入後信任裝置 cookie 也給首頁請求用；網址保留路徑前綴\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.84/LWRemote.ipa",
           "size": 62721224
-        },
-        {
-          "version": "1.0.83",
-          "buildVersion": "83",
-          "date": "2026-12-15T00:15:48Z",
-          "localizedDescription": "App：電腦／程式（Desktop）已經在跑就用 resume 加入，不再先 cancel（配合電腦本機小觀眾，Sunshine 不重測編碼器）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.83/LWRemote.ipa",
-          "size": 62702314
         }
       ],
       "appPermissions": {
