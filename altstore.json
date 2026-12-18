@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.99",
+          "buildVersion": "99",
+          "date": "2026-12-18T06:06:34Z",
+          "localizedDescription": "雲端編譯改用機器上最新的 Xcode（AlarmKit 要 iOS 26 SDK）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.99/LWRemote.ipa",
+          "size": 64562489
+        },
+        {
           "version": "1.0.98",
           "buildVersion": "98",
           "date": "2026-12-18T05:24:18Z",
@@ -81,19 +89,12 @@
           "localizedDescription": "App 1.0.90：在家走家裡直連進遊戲、出門換行動網路時自動改走外網入口（或 Tailscale）重新連（12/16 14:44 在家進遊戲，換 5G 後網頁一直連家裡 10.0.0.2，卡「連線中…」兩分鐘以上）；SwiftUI 重畫不會把網址改回家裡位址\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.90/LWRemote.ipa",
           "size": 64490869
-        },
-        {
-          "version": "1.0.89",
-          "buildVersion": "89",
-          "date": "2026-12-16T01:59:26Z",
-          "localizedDescription": "App 1.0.89：Last War 串流可以跑滿 120Hz：Info.plist 開 CADisableMinimumFrameDurationOnPhone（沒開 iPhone 第三方 App 最多 60Hz），串流要求超過 60 張時掛 CADisplayLink 指定 120，停止串流就拿掉\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.89/LWRemote.ipa",
-          "size": 64485262
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
+          "NSAlarmKitUsageDescription": "遊戲裡的待辦事件（國防部長上任、屍潮等）快開始時，用系統鬧鐘提醒你。",
           "NSLocalNetworkUsageDescription": "連到家裡電腦上的 Last War 輔助工具（同一個 Wi-Fi 時）。",
           "NSPhotoLibraryUsageDescription": "在 App 裡截圖時，把那張截圖傳到電腦存進 pCloud（同步到雲端）。只讀最新那張截圖。"
         }
