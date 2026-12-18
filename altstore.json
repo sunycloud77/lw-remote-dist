@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.97",
+          "buildVersion": "97",
+          "date": "2026-12-18T05:14:04Z",
+          "localizedDescription": "App 1.0.97：鎖定畫面卡片拿掉失靈的鹿車／內政／國防／打怪按鈕（動態島展開也拿掉），換成預約卡片：小標＋大倒數＋上任時間（使用者 12/18）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.97/LWRemote.ipa",
+          "size": 64502480
+        },
+        {
           "version": "1.0.96",
           "buildVersion": "96",
           "date": "2026-12-18T03:40:27Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.88：手機後台霧面玻璃由 App 畫（網頁 backdrop-filter 模糊不到底下的原生影像）：網頁送 {t:'glass'} 位置，App 在影像上、網頁下放 iOS 模糊\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.88/LWRemote.ipa",
           "size": 64484552
-        },
-        {
-          "version": "1.0.87",
-          "buildVersion": "87",
-          "date": "2026-12-15T09:34:40Z",
-          "localizedDescription": "App：AltStore 來源名稱也改成 The One\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.87/LWRemote.ipa",
-          "size": 64484331
         }
       ],
       "appPermissions": {
