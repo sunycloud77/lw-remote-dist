@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.102",
+          "buildVersion": "102",
+          "date": "2026-12-18T07:26:43Z",
+          "localizedDescription": "App 1.0.102：設定頁快捷動作加「待辦提醒（鬧鐘／通知／不提示）」，直接打開網頁的待辦提醒頁（原生設定頁看不到網頁按鈕）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.102/LWRemote.ipa",
+          "size": 64524459
+        },
+        {
           "version": "1.0.101",
           "buildVersion": "101",
           "date": "2026-12-18T06:49:06Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.93：遊戲頁狀況走原生 HTTP 回報給電腦（/hub/diag，寫進 remote_log）：要載入的網址、載好／載入失敗、網頁程序被關、WebSocket 要連的網址／連上／錯誤／關閉代碼、網頁錯誤、Promise 錯誤、console.error；金鑰遮掉，一分鐘最多 40 筆（12/18 Mac 模擬器 iPhone Duo 遊戲頁卡讀取 97%、WebSocket 沒連上，看不到原因）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.93/LWRemote.ipa",
           "size": 64492245
-        },
-        {
-          "version": "1.0.92",
-          "buildVersion": "92",
-          "date": "2026-12-17T16:42:20Z",
-          "localizedDescription": "App 1.0.92：Debug 版 WKWebView 開 isInspectable，讓 Mac 模擬器（iPhone Duo）能用 Safari 網頁檢閱器看遊戲頁 console；正式版不變\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.92/LWRemote.ipa",
-          "size": 64490412
         }
       ],
       "appPermissions": {
