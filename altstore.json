@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.100",
+          "buildVersion": "100",
+          "date": "2026-12-18T06:19:54Z",
+          "localizedDescription": "還原「雲端編譯改用最新 Xcode」：預設的 Xcode 26.3 已經有 AlarmKit，改了反而沒出新版\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.100/LWRemote.ipa",
+          "size": 64521012
+        },
+        {
           "version": "1.0.99",
           "buildVersion": "99",
           "date": "2026-12-18T06:06:34Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.91：讀取畫面在畫面一到就收起（不再至少蓋 0.8 秒、不等趴數衝到 100 停 LOADING COMPLETE），0.2 秒淡出；使用者 12/17 發現不開讀取畫面反而比較快\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.91/LWRemote.ipa",
           "size": 64490404
-        },
-        {
-          "version": "1.0.90",
-          "buildVersion": "90",
-          "date": "2026-12-16T06:58:30Z",
-          "localizedDescription": "App 1.0.90：在家走家裡直連進遊戲、出門換行動網路時自動改走外網入口（或 Tailscale）重新連（12/16 14:44 在家進遊戲，換 5G 後網頁一直連家裡 10.0.0.2，卡「連線中…」兩分鐘以上）；SwiftUI 重畫不會把網址改回家裡位址\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.90/LWRemote.ipa",
-          "size": 64490869
         }
       ],
       "appPermissions": {
