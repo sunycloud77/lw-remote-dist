@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.107",
+          "buildVersion": "107",
+          "date": "2026-12-18T13:02:29Z",
+          "localizedDescription": "App 1.0.107：鬧鐘設定結果回報給電腦（權限、已設、失敗原因、系統裡幾個）；權限沒開或失敗下次會再試（12/18 20:55 沒響查原因）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.107/LWRemote.ipa",
+          "size": 64532338
+        },
+        {
           "version": "1.0.106",
           "buildVersion": "106",
           "date": "2026-12-18T10:16:54Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.98：鎖定畫面卡片＋動態島加主堡「待辦事件」：下一個（名稱＋時間＋倒數）＋後面幾個小字（電腦讀進來的）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.98/LWRemote.ipa",
           "size": 64518709
-        },
-        {
-          "version": "1.0.97",
-          "buildVersion": "97",
-          "date": "2026-12-18T05:14:04Z",
-          "localizedDescription": "App 1.0.97：鎖定畫面卡片拿掉失靈的鹿車／內政／國防／打怪按鈕（動態島展開也拿掉），換成預約卡片：小標＋大倒數＋上任時間（使用者 12/18）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.97/LWRemote.ipa",
-          "size": 64502480
         }
       ],
       "appPermissions": {
