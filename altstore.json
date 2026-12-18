@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.104",
+          "buildVersion": "104",
+          "date": "2026-12-18T10:04:57Z",
+          "localizedDescription": "App 1.0.104：鎖定畫面卡片壓矮（12/18 截圖上下被切）：待辦小標併進名稱行、倒數 26、後面待辦用小字、外框與間距縮小\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.104/LWRemote.ipa",
+          "size": 64535328
+        },
+        {
           "version": "1.0.103",
           "buildVersion": "103",
           "date": "2026-12-18T09:56:40Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.95：在 App 裡用側鍵＋音量鍵截圖 → 從相簿拿這張截圖傳到電腦 /hub/shotup，存進跟一鍵截圖同一個資料夾（有 pCloud 就同步到雲端）；第一次會問照片權限（使用者 12/18）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.95/LWRemote.ipa",
           "size": 64501383
-        },
-        {
-          "version": "1.0.94",
-          "buildVersion": "94",
-          "date": "2026-12-17T23:29:04Z",
-          "localizedDescription": "App 1.0.94：Debug 版加開機參數 -lwOpen game|main|prog，開 App 直接進第一台電腦的那一格（Mac 模擬器 iPhone Duo 測試沒辦法遠端點卡片）；正式版不變\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.94/LWRemote.ipa",
-          "size": 64492261
         }
       ],
       "appPermissions": {
