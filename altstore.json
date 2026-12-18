@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.96",
+          "buildVersion": "96",
+          "date": "2026-12-18T03:40:27Z",
+          "localizedDescription": "App 1.0.96：隱藏輸入框一開始就放到畫面外（之前在左上角露出一個小方框，使用者 12/18 截圖）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.96/LWRemote.ipa",
+          "size": 64501530
+        },
+        {
           "version": "1.0.95",
           "buildVersion": "95",
           "date": "2026-12-18T03:12:42Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：AltStore 來源名稱也改成 The One\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.87/LWRemote.ipa",
           "size": 64484331
-        },
-        {
-          "version": "1.0.86",
-          "buildVersion": "86",
-          "date": "2026-12-15T09:24:00Z",
-          "localizedDescription": "App：改名 The One、新圖示設為預設（原本藍色轉盤留在「我的 → App 圖示」可切回）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.86/LWRemote.ipa",
-          "size": 64484346
         }
       ],
       "appPermissions": {
