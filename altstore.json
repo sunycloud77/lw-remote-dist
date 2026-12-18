@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.103",
+          "buildVersion": "103",
+          "date": "2026-12-18T09:56:40Z",
+          "localizedDescription": "App 1.0.103：鎖定畫面待辦放大（使用者 12/18 選 G）：左名稱＋時間、右大倒數，細線下列出後面的待辦\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.103/LWRemote.ipa",
+          "size": 64534099
+        },
+        {
           "version": "1.0.102",
           "buildVersion": "102",
           "date": "2026-12-18T07:26:43Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.94：Debug 版加開機參數 -lwOpen game|main|prog，開 App 直接進第一台電腦的那一格（Mac 模擬器 iPhone Duo 測試沒辦法遠端點卡片）；正式版不變\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.94/LWRemote.ipa",
           "size": 64492261
-        },
-        {
-          "version": "1.0.93",
-          "buildVersion": "93",
-          "date": "2026-12-17T17:19:41Z",
-          "localizedDescription": "App 1.0.93：遊戲頁狀況走原生 HTTP 回報給電腦（/hub/diag，寫進 remote_log）：要載入的網址、載好／載入失敗、網頁程序被關、WebSocket 要連的網址／連上／錯誤／關閉代碼、網頁錯誤、Promise 錯誤、console.error；金鑰遮掉，一分鐘最多 40 筆（12/18 Mac 模擬器 iPhone Duo 遊戲頁卡讀取 97%、WebSocket 沒連上，看不到原因）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.93/LWRemote.ipa",
-          "size": 64492245
         }
       ],
       "appPermissions": {
