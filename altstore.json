@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.98",
+          "buildVersion": "98",
+          "date": "2026-12-18T05:24:18Z",
+          "localizedDescription": "App 1.0.98：鎖定畫面卡片＋動態島加主堡「待辦事件」：下一個（名稱＋時間＋倒數）＋後面幾個小字（電腦讀進來的）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.98/LWRemote.ipa",
+          "size": 64518709
+        },
+        {
           "version": "1.0.97",
           "buildVersion": "97",
           "date": "2026-12-18T05:14:04Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.89：Last War 串流可以跑滿 120Hz：Info.plist 開 CADisableMinimumFrameDurationOnPhone（沒開 iPhone 第三方 App 最多 60Hz），串流要求超過 60 張時掛 CADisplayLink 指定 120，停止串流就拿掉\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.89/LWRemote.ipa",
           "size": 64485262
-        },
-        {
-          "version": "1.0.88",
-          "buildVersion": "88",
-          "date": "2026-12-15T13:56:23Z",
-          "localizedDescription": "App 1.0.88：手機後台霧面玻璃由 App 畫（網頁 backdrop-filter 模糊不到底下的原生影像）：網頁送 {t:'glass'} 位置，App 在影像上、網頁下放 iOS 模糊\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.88/LWRemote.ipa",
-          "size": 64484552
         }
       ],
       "appPermissions": {
