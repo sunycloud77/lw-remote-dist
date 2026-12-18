@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.108",
+          "buildVersion": "108",
+          "date": "2026-12-18T13:24:37Z",
+          "localizedDescription": "雲端編譯改用 macos-26（Xcode 26，iOS 26 SDK 才有 AlarmKit）；macos-15 編出來的 App 沒有系統鬧鐘\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.108/LWRemote.ipa",
+          "size": 64580297
+        },
+        {
           "version": "1.0.107",
           "buildVersion": "107",
           "date": "2026-12-18T13:02:29Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "雲端編譯改用機器上最新的 Xcode（AlarmKit 要 iOS 26 SDK）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.99/LWRemote.ipa",
           "size": 64562489
-        },
-        {
-          "version": "1.0.98",
-          "buildVersion": "98",
-          "date": "2026-12-18T05:24:18Z",
-          "localizedDescription": "App 1.0.98：鎖定畫面卡片＋動態島加主堡「待辦事件」：下一個（名稱＋時間＋倒數）＋後面幾個小字（電腦讀進來的）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.98/LWRemote.ipa",
-          "size": 64518709
         }
       ],
       "appPermissions": {
