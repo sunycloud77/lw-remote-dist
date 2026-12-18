@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.106",
+          "buildVersion": "106",
+          "date": "2026-12-18T10:16:54Z",
+          "localizedDescription": "render_lockcard：去掉 CRLF 再拿掉 @main\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.106/LWRemote.ipa",
+          "size": 64531867
+        },
+        {
           "version": "1.0.105",
           "buildVersion": "105",
           "date": "2026-12-18T10:07:32Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.97：鎖定畫面卡片拿掉失靈的鹿車／內政／國防／打怪按鈕（動態島展開也拿掉），換成預約卡片：小標＋大倒數＋上任時間（使用者 12/18）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.97/LWRemote.ipa",
           "size": 64502480
-        },
-        {
-          "version": "1.0.96",
-          "buildVersion": "96",
-          "date": "2026-12-18T03:40:27Z",
-          "localizedDescription": "App 1.0.96：隱藏輸入框一開始就放到畫面外（之前在左上角露出一個小方框，使用者 12/18 截圖）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.96/LWRemote.ipa",
-          "size": 64501530
         }
       ],
       "appPermissions": {
