@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.114",
+          "buildVersion": "114",
+          "date": "2026-12-23T20:12:26Z",
+          "localizedDescription": "1.0.114：退出再進、滑掉重開都不會再卡 10 秒\n・「程式」「電腦」「Last War」還沒出畫面就離開，馬上再進，以前要等 10～20 秒；現在約 1～2 秒就有畫面\n・連線到一半把 App 整個滑掉重開，也一樣很快（1.0.113 還沒包含這個）\n・在三個畫面之間快速切換，不會再把後面那個卡住\n・不用搭配新的電腦工具",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.114/LWRemote.ipa",
+          "size": 64581927
+        },
+        {
           "version": "1.0.113",
           "buildVersion": "113",
           "date": "2026-12-23T19:58:42Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.105：鎖定畫面待辦改 F2（使用者 12/18）：任務名稱最大、時間緊接下面、右邊倒數；並排兩塊也是名稱→時間→倒數；寬度不夠自動縮字\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.105/LWRemote.ipa",
           "size": 64533069
-        },
-        {
-          "version": "1.0.104",
-          "buildVersion": "104",
-          "date": "2026-12-18T10:04:57Z",
-          "localizedDescription": "App 1.0.104：鎖定畫面卡片壓矮（12/18 截圖上下被切）：待辦小標併進名稱行、倒數 26、後面待辦用小字、外框與間距縮小\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.104/LWRemote.ipa",
-          "size": 64535328
         }
       ],
       "appPermissions": {
