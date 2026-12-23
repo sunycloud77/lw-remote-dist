@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.113",
+          "buildVersion": "113",
+          "date": "2026-12-23T19:58:42Z",
+          "localizedDescription": "1.0.113：退出再進不會再卡 10 秒\n・「程式」「電腦」「Last War」點進去、還沒出畫面就離開，馬上再進，以前要等 10～20 秒；現在約 1～2 秒就有畫面\n・在三個畫面之間快速切換也不會再把後面那個卡住\n・不用搭配新的電腦工具",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.113/LWRemote.ipa",
+          "size": 64581771
+        },
+        {
           "version": "1.0.112",
           "buildVersion": "112",
           "date": "2026-12-23T14:20:25Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.104：鎖定畫面卡片壓矮（12/18 截圖上下被切）：待辦小標併進名稱行、倒數 26、後面待辦用小字、外框與間距縮小\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.104/LWRemote.ipa",
           "size": 64535328
-        },
-        {
-          "version": "1.0.103",
-          "buildVersion": "103",
-          "date": "2026-12-18T09:56:40Z",
-          "localizedDescription": "App 1.0.103：鎖定畫面待辦放大（使用者 12/18 選 G）：左名稱＋時間、右大倒數，細線下列出後面的待辦\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.103/LWRemote.ipa",
-          "size": 64534099
         }
       ],
       "appPermissions": {
