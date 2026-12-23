@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.111",
+          "buildVersion": "111",
+          "date": "2026-12-23T09:03:45Z",
+          "localizedDescription": "1.0.111：首頁改回原本的樣子\n\n・首頁改回卡片版：遊戲、程式、電腦、我的程式、在電腦開、視窗、「我的」設定都回來了\n・用行動網路時縮圖會先抓一次再停（以前完全不抓，首頁會空空的）\n・設定的每一列整列都點得到\n・拿掉手勢教學\n・iPhone Duo 的滿版畫面保留",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.111/LWRemote.ipa",
+          "size": 64581259
+        },
+        {
           "version": "1.0.110",
           "buildVersion": "110",
           "date": "2026-12-23T06:00:42Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.102：設定頁快捷動作加「待辦提醒（鬧鐘／通知／不提示）」，直接打開網頁的待辦提醒頁（原生設定頁看不到網頁按鈕）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.102/LWRemote.ipa",
           "size": 64524459
-        },
-        {
-          "version": "1.0.101",
-          "buildVersion": "101",
-          "date": "2026-12-18T06:49:06Z",
-          "localizedDescription": "App 1.0.100：鎖定畫面預約／待辦改成兩塊毛玻璃白並排（左部長、右下一個待辦），拿掉深色色塊（使用者 12/18 選 E）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.101/LWRemote.ipa",
-          "size": 64523452
         }
       ],
       "appPermissions": {
