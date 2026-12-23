@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.112",
+          "buildVersion": "112",
+          "date": "2026-12-23T14:20:25Z",
+          "localizedDescription": "1.0.112：鎖定畫面卡片把待辦放左邊\n・屍潮等待辦在左邊，部長在右邊\n・自動排的部長離現在超過 3 小時就不顯示（要電腦工具新版）",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.112/LWRemote.ipa",
+          "size": 64581251
+        },
+        {
           "version": "1.0.111",
           "buildVersion": "111",
           "date": "2026-12-23T09:03:45Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.103：鎖定畫面待辦放大（使用者 12/18 選 G）：左名稱＋時間、右大倒數，細線下列出後面的待辦\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.103/LWRemote.ipa",
           "size": 64534099
-        },
-        {
-          "version": "1.0.102",
-          "buildVersion": "102",
-          "date": "2026-12-18T07:26:43Z",
-          "localizedDescription": "App 1.0.102：設定頁快捷動作加「待辦提醒（鬧鐘／通知／不提示）」，直接打開網頁的待辦提醒頁（原生設定頁看不到網頁按鈕）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.102/LWRemote.ipa",
-          "size": 64524459
         }
       ],
       "appPermissions": {
