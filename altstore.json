@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.110",
+          "buildVersion": "110",
+          "date": "2026-12-23T06:00:42Z",
+          "localizedDescription": "1.0.110：首頁和設定改成極簡，按鈕集中在右下角\n\n・首頁就是 Last War 的即時畫面，點一下進遊戲；左下角看電腦狀態、換模式\n・右下角一排按鈕：設定、遊戲、程式、電腦\n・支援 iPhone Duo：兩塊螢幕都佔滿，轉向和開合不用重新連線\n・回到 App 時不再重複開兩次串流（以前偶爾會卡 10 秒連不上）\n・請搭配電腦工具 V10.28 以上",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.110/LWRemote.ipa",
+          "size": 64508401
+        },
+        {
           "version": "1.0.109",
           "buildVersion": "109",
           "date": "2026-12-22T02:50:53Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.100：鎖定畫面預約／待辦改成兩塊毛玻璃白並排（左部長、右下一個待辦），拿掉深色色塊（使用者 12/18 選 E）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.101/LWRemote.ipa",
           "size": 64523452
-        },
-        {
-          "version": "1.0.100",
-          "buildVersion": "100",
-          "date": "2026-12-18T06:19:54Z",
-          "localizedDescription": "還原「雲端編譯改用最新 Xcode」：預設的 Xcode 26.3 已經有 AlarmKit，改了反而沒出新版\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.100/LWRemote.ipa",
-          "size": 64521012
         }
       ],
       "appPermissions": {
