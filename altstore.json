@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.118",
+          "buildVersion": "118",
+          "date": "2026-12-24T09:20:12Z",
+          "localizedDescription": "1.0.118：每一頁的動態島都能下拉切換、長壓回首頁\n・Last War、程式、電腦、Switch 2 都一樣：手指按在動態島往下拉，跳出切換；長壓回首頁\n・橫著拿時，從動態島往畫面裡拉，或直直往下拉都可以\n・拿掉動態島左右滑切換；Switch 2 短壓動態島不再跳回首頁\n・切換視窗多了 Switch 2；程式、電腦、Last War 之間切換不用整頁重開\n・快速鍵、下排快捷存在電腦，更新 App 不會再不見（電腦版要 V10.42）",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.118/LWRemote.ipa",
+          "size": 64762605
+        },
+        {
           "version": "1.0.117",
           "buildVersion": "117",
           "date": "2026-12-24T07:15:35Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App：鍵盤上方工具列改成自己排的一排（iOS 27.3 後 UIToolbar 按鈕變寬膠囊，✕ 被擠到畫面外）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.109/LWRemote.ipa",
           "size": 64582054
-        },
-        {
-          "version": "1.0.108",
-          "buildVersion": "108",
-          "date": "2026-12-18T13:24:37Z",
-          "localizedDescription": "雲端編譯改用 macos-26（Xcode 26，iOS 26 SDK 才有 AlarmKit）；macos-15 編出來的 App 沒有系統鬧鐘\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.108/LWRemote.ipa",
-          "size": 64580297
         }
       ],
       "appPermissions": {
