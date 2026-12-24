@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.116",
+          "buildVersion": "116",
+          "date": "2026-12-24T04:37:35Z",
+          "localizedDescription": "1.0.116：首頁多了「Switch 2」，點一下就全螢幕玩\n・首頁「Switch 2」那一格點一下就開始，自動轉成橫的，不用再開瀏覽器\n・想從手機桌面直接開：打開「捷徑」→ 資料庫 → The One → 長按「Switch 2」→ 加入主畫面\n・首頁長按任何一格，往上或往下拖就能換順序，會記住\n・預覽畫面可以按右上角的 ⌃ 收起來；沒開的那一格自己縮成一條\n・開著的視窗列在預覽旁邊，點一下切過去；我的程式排成一排，多的往右滑\n・底下三顆按鈕拿掉，改按上面的分類；「手機＋S11」「純桌機」改叫「平板」「桌機」\n・「程式」「電腦」連上卻沒收到畫面，2 秒就自己重連\n・Last War 鬧鐘暫停時，更新後開一次 App，以前設好的會取消（鬧鐘權限關著也試）",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.116/LWRemote.ipa",
+          "size": 64715782
+        },
+        {
           "version": "1.0.115",
           "buildVersion": "115",
           "date": "2026-12-24T01:08:03Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "App 1.0.107：鬧鐘設定結果回報給電腦（權限、已設、失敗原因、系統裡幾個）；權限沒開或失敗下次會再試（12/18 20:55 沒響查原因）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.107/LWRemote.ipa",
           "size": 64532338
-        },
-        {
-          "version": "1.0.106",
-          "buildVersion": "106",
-          "date": "2026-12-18T10:16:54Z",
-          "localizedDescription": "render_lockcard：去掉 CRLF 再拿掉 @main\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.106/LWRemote.ipa",
-          "size": 64531867
         }
       ],
       "appPermissions": {
