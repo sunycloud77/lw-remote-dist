@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.117",
+          "buildVersion": "117",
+          "date": "2026-12-24T07:15:35Z",
+          "localizedDescription": "1.0.117：玩 Switch 2 時，按動態島就能回首頁或切換\n・Switch 2：短壓動態島回首頁；長壓跳出切換，可以直接到程式、電腦或開著的視窗，點旁邊收起來\n・正在推搖桿或按按鈕時，手擦到動態島不會跳出去\n・鍵盤上面那排（輸入法、快速鍵…）改成不透明，不會再跟電腦的工作列疊在一起\n・打字時畫面多往上推一點，輸入框下面那一行不會被蓋住",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.117/LWRemote.ipa",
+          "size": 64754380
+        },
+        {
           "version": "1.0.116",
           "buildVersion": "116",
           "date": "2026-12-24T04:37:35Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "雲端編譯改用 macos-26（Xcode 26，iOS 26 SDK 才有 AlarmKit）；macos-15 編出來的 App 沒有系統鬧鐘\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.108/LWRemote.ipa",
           "size": 64580297
-        },
-        {
-          "version": "1.0.107",
-          "buildVersion": "107",
-          "date": "2026-12-18T13:02:29Z",
-          "localizedDescription": "App 1.0.107：鬧鐘設定結果回報給電腦（權限、已設、失敗原因、系統裡幾個）；權限沒開或失敗下次會再試（12/18 20:55 沒響查原因）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.107/LWRemote.ipa",
-          "size": 64532338
         }
       ],
       "appPermissions": {
