@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.115",
+          "buildVersion": "115",
+          "date": "2026-12-24T01:08:03Z",
+          "localizedDescription": "1.0.115：進「程式」「電腦」更快，等的時候不再是黑畫面\n・第二次以後點進去：App 馬上先開影像，不等網頁載好；等的時候先放上次的畫面（調暗、寫「連線中」），新畫面到了才換\n・從背景回來超過 8 秒：App 馬上自己重連，不會再黑很久；離開幾秒就回來的，畫面直接還在\n・電腦把 Last War 鬧鐘暫停時，手機上已經設好的那幾個會取消\n・請先把電腦工具更新到 V10.39（已裝好）",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.115/LWRemote.ipa",
+          "size": 64602881
+        },
+        {
           "version": "1.0.114",
           "buildVersion": "114",
           "date": "2026-12-23T20:12:26Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "render_lockcard：去掉 CRLF 再拿掉 @main\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.106/LWRemote.ipa",
           "size": 64531867
-        },
-        {
-          "version": "1.0.105",
-          "buildVersion": "105",
-          "date": "2026-12-18T10:07:32Z",
-          "localizedDescription": "App 1.0.105：鎖定畫面待辦改 F2（使用者 12/18）：任務名稱最大、時間緊接下面、右邊倒數；並排兩塊也是名稱→時間→倒數；寬度不夠自動縮字\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.105/LWRemote.ipa",
-          "size": 64533069
         }
       ],
       "appPermissions": {
