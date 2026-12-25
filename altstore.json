@@ -11,6 +11,14 @@
       "iconURL": "https://raw.githubusercontent.com/sunycloud77/lw-remote-dist/main/icon.png",
       "versions": [
         {
+          "version": "1.0.122",
+          "buildVersion": "122",
+          "date": "2026-12-25T14:06:34Z",
+          "localizedDescription": "1.0.122：離開一陣子再進「程式」「電腦」，不會太早放棄又重連\n・離開 5 分鐘以上再回來：第一次會等到畫面出來。1.0.121 從背景回來時還是只等 2 秒就重連，12/25 21:05 那次因此等了 7.8 秒，照紀錄推算會變成約 5.5 秒\n・電腦開畫面比較慢的時候，等待從 5 秒放寬到 8 秒\n・剛離開一下就回來的不變：2 秒沒收到畫面就重連",
+          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.122/LWRemote.ipa",
+          "size": 4610654
+        },
+        {
           "version": "1.0.121",
           "buildVersion": "121",
           "date": "2026-12-25T11:33:48Z",
@@ -81,14 +89,6 @@
           "localizedDescription": "1.0.113：退出再進不會再卡 10 秒\n・「程式」「電腦」「Last War」點進去、還沒出畫面就離開，馬上再進，以前要等 10～20 秒；現在約 1～2 秒就有畫面\n・在三個畫面之間快速切換也不會再把後面那個卡住\n・不用搭配新的電腦工具",
           "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.113/LWRemote.ipa",
           "size": 64581771
-        },
-        {
-          "version": "1.0.112",
-          "buildVersion": "112",
-          "date": "2026-12-23T14:20:25Z",
-          "localizedDescription": "1.0.112：鎖定畫面卡片把待辦放左邊\n・屍潮等待辦在左邊，部長在右邊\n・自動排的部長離現在超過 3 小時就不顯示（要電腦工具新版）",
-          "downloadURL": "https://github.com/sunycloud77/lw-remote-dist/releases/download/v1.0.112/LWRemote.ipa",
-          "size": 64581251
         }
       ],
       "appPermissions": {
